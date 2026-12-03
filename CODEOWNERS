@@ -1,3 +1,2 @@
-# Default code owner for every quantcli repo without its own CODEOWNERS.
-# Branch protection rules that require code owner review will pull from here.
+# Code owners for this repository. Each repository needs its own CODEOWNERS for OwnerGate.
 * @DTTerastar
